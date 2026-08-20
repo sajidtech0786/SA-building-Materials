@@ -1,0 +1,158 @@
+
+/* === RESPONSIVE - TABLET === */
+
+@media (max-width: 991px) {
+
+    .why-title {
+        font-size: 36px;
+    }
+
+    .why-image-wrapper {
+        padding-left: 0;
+    }
+
+    .quote-title {
+        font-size: 36px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1.4fr 1fr 1fr;
+        gap: 40px;
+    }
+
+    .footer-contact-block {
+        grid-column: span 2;
+    }
+}
+
+
+/* ===RESPONSIVE - MOBILE === */
+
+@media (max-width: 768px) {
+
+    .materials-section {
+        padding: 70px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .material-image {
+        height: 230px;
+    }
+
+    .how-section {
+        padding: 70px 0;
+    }
+
+    .how-card {
+        margin-bottom: 20px;
+    }
+
+    .how-cta {
+        margin-top: 35px;
+    }
+
+    .how-cta h3 {
+        font-size: 23px;
+    }
+
+    .delivery-section {
+        padding: 70px 0;
+    }
+
+    .delivery-image {
+        height: 230px;
+    }
+
+    .reviews-section {
+        padding: 70px 0;
+    }
+
+    .review-card {
+        padding: 25px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 38px;
+        padding-bottom: 40px;
+    }
+
+    .footer-contact-block {
+        grid-column: auto;
+    }
+
+    .footer-location {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .footer-location-link {
+        margin-left: 55px;
+    }
+
+    .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px 0;
+    }
+}
+
+
+/* ===RESPONSIVE - SMALL MOBILE === */
+
+@media (max-width: 576px) {
+
+    .why-us-section {
+        padding: 70px 0;
+    }
+
+    .why-title {
+        font-size: 32px;
+    }
+
+    .why-features {
+        grid-template-columns: 1fr;
+    }
+
+    .why-image-wrapper img {
+        height: 380px;
+    }
+
+    .experience-card {
+        bottom: 20px;
+    }
+
+    .quote-section {
+        padding: 70px 0;
+    }
+
+    .quote-title {
+        font-size: 32px;
+    }
+
+    .quote-form-wrapper {
+        padding: 25px 20px;
+    }
+}
+
+
+/* === RESPONSIVE - EXTRA SMALL === */
+
+@media (max-width: 480px) {
+
+    .footer-contact-buttons {
+        width: 100%;
+    }
+
+    .footer-call-btn,
+    .footer-whatsapp-btn {
+        width: 100%;
+    }
+
+    .footer-bottom-links {
+        flex-wrap: wrap;
+    }
+}
