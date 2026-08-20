@@ -156,3 +156,451 @@
         flex-wrap: wrap;
     }
 }
+
+
+
+
+
+
+/* =========================================
+   MOBILE RESPONSIVE FIX
+========================================= */
+
+@media (max-width: 767px) {
+
+    /* ---------- GLOBAL ---------- */
+
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 100%;
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+
+    /* ---------- NAVBAR ---------- */
+
+    .navbar {
+        padding: 10px 0;
+    }
+
+    .navbar-logo {
+        width: 65px;
+        height: 38px;
+    }
+
+    .navbar-brand {
+        font-size: 19px;
+    }
+
+    .navbar-nav .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .navbar-collapse {
+        padding-top: 10px;
+    }
+
+    .quote-btn {
+        display: inline-block;
+        margin-top: 8px;
+    }
+
+
+    /* ---------- HERO ---------- */
+
+    .hero-section {
+        min-height: 100vh;
+        background-position: center center;
+    }
+
+    .hero-section .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .hero-tag {
+        font-size: 11px;
+        letter-spacing: 2px;
+        margin-bottom: 12px;
+    }
+
+    .hero-section h1 {
+        font-size: 36px;
+        line-height: 1.2;
+        margin-bottom: 18px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 25px;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .hero-buttons .btn {
+        margin-right: 0;
+        width: auto;
+        padding: 11px 20px;
+    }
+
+
+    /* ---------- SECTION HEADINGS ---------- */
+
+    .section-heading {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+        line-height: 1.25;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+
+    /* ---------- MATERIALS ---------- */
+
+    .materials-section {
+        padding: 65px 0;
+    }
+
+    .material-card {
+        margin-bottom: 20px;
+    }
+
+    .material-image {
+        height: 210px;
+    }
+
+    .material-content {
+        padding: 20px;
+    }
+
+    .material-content h3 {
+        font-size: 20px;
+    }
+
+    .material-content p {
+        min-height: auto;
+        font-size: 14px;
+    }
+
+    .material-number {
+        top: 18px;
+        right: 18px;
+        font-size: 24px;
+    }
+
+
+    /* ---------- WHY US ---------- */
+
+    .why-us-section {
+        padding: 65px 0;
+    }
+
+    .why-title {
+        font-size: 30px;
+        line-height: 1.25;
+    }
+
+    .why-description {
+        font-size: 14px;
+        line-height: 1.65;
+        margin-bottom: 25px;
+    }
+
+    .why-features {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .why-feature {
+        gap: 12px;
+    }
+
+    .why-icon {
+        min-width: 42px;
+        height: 42px;
+    }
+
+    .why-image-wrapper {
+        padding-left: 0;
+        margin-top: 35px;
+    }
+
+    .why-image-wrapper img {
+        height: 350px;
+    }
+
+    .experience-card {
+        left: 10px;
+        bottom: 15px;
+        padding: 14px 17px;
+    }
+
+    .experience-card strong {
+        font-size: 25px;
+    }
+
+    .experience-card span {
+        font-size: 10px;
+    }
+
+
+    /* ---------- HOW IT WORKS ---------- */
+
+    .how-section {
+        padding: 65px 0;
+    }
+
+    .how-card {
+        margin-bottom: 18px;
+        padding: 30px 20px;
+    }
+
+    .step-icon {
+        width: 58px;
+        height: 58px;
+        font-size: 22px;
+    }
+
+    .how-card h3 {
+        font-size: 17px;
+    }
+
+    .how-card p {
+        font-size: 13px;
+    }
+
+    .how-cta {
+        margin-top: 25px;
+        padding: 30px 18px;
+    }
+
+    .how-cta h3 {
+        font-size: 21px;
+    }
+
+    .how-cta p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+
+    /* ---------- DELIVERY ---------- */
+
+    .delivery-section {
+        padding: 65px 0;
+    }
+
+    .delivery-card {
+        margin-bottom: 20px;
+    }
+
+    .delivery-image {
+        height: 210px;
+    }
+
+    .delivery-content {
+        padding: 20px;
+    }
+
+    .delivery-content h3 {
+        font-size: 21px;
+    }
+
+    .delivery-content p {
+        min-height: auto;
+    }
+
+    .delivery-number {
+        top: 17px;
+        right: 18px;
+        font-size: 24px;
+    }
+
+
+    /* ---------- REVIEWS ---------- */
+
+    .reviews-section {
+        padding: 65px 0;
+    }
+
+    .review-card {
+        padding: 22px;
+        margin-bottom: 18px;
+    }
+
+    .review-stars {
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+
+    .review-text {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+    /* ---------- GET A QUOTE ---------- */
+
+    .quote-section {
+        padding: 65px 0;
+    }
+
+    .quote-title {
+        font-size: 30px;
+        line-height: 1.25;
+    }
+
+    .quote-description {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 28px;
+    }
+
+    .contact-info {
+        gap: 18px;
+        margin-bottom: 35px;
+    }
+
+    .contact-item {
+        gap: 11px;
+    }
+
+    .contact-icon {
+        width: 42px;
+        height: 42px;
+        min-width: 42px;
+    }
+
+    .quote-form-wrapper {
+        padding: 22px 18px;
+    }
+
+    .quote-form-wrapper h3 {
+        font-size: 22px;
+    }
+
+    .quote-form-wrapper .form-control,
+    .quote-form-wrapper .form-select {
+        min-height: 45px;
+        font-size: 13px;
+    }
+
+
+    /* ---------- FOOTER ---------- */
+
+    .modern-footer {
+        padding-top: 55px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-bottom: 35px;
+    }
+
+    .footer-description {
+        max-width: 100%;
+        font-size: 13px;
+    }
+
+    .footer-column h4,
+    .footer-contact-block h4 {
+        margin-bottom: 18px;
+    }
+
+    .footer-contact-block > p {
+        max-width: 100%;
+    }
+
+    .footer-contact-buttons {
+        width: 100%;
+    }
+
+    .footer-call-btn,
+    .footer-whatsapp-btn {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .footer-location {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .footer-location-link {
+        margin-left: 0;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 20px 0;
+    }
+
+    .footer-bottom-links {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .hero-section h1 {
+        font-size: 31px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .why-title {
+        font-size: 28px;
+    }
+
+    .quote-title {
+        font-size: 28px;
+    }
+
+    .experience-card {
+        padding: 12px 14px;
+    }
+
+    .experience-card strong {
+        font-size: 22px;
+    }
+}
